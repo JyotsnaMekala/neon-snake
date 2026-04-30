@@ -1,0 +1,10 @@
+{
+  "name": "Neon Snake & Beats",
+  "description": "A high-octane Snake game integrated with a cyberpunk music player featuring AI-generated tracks and a dark neon aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Snake Game",
+    "Music Player",
+    "Neon Design"
+  ]
+}
